@@ -1,3 +1,19 @@
+@font-face {
+  font-family: "Overpass";
+  src: url("/fonts/overpass.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Overpass";
+  src: url("/fonts/overpass-bold.woff") format("woff");
+  font-style: normal;
+  font-weight: 700 900;
+  font-display: swap;
+}
+
 .l-header {
   background: var(--boxBackgroundColor);
   backdrop-filter: blur(var(--blur-md));
@@ -30,6 +46,8 @@
 }
 
 .l-header__highlightText {
+  font-family: "Overpass", sans-serif;
+  letter-spacing: 0.04em;
   color: #ef4444;
   font-weight: 700;
   filter: drop-shadow(1px 1px 0px rgb(255, 255, 255))

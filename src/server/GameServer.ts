@@ -135,6 +135,10 @@ export class GameServer {
     if (gameConfig.playerTeams !== undefined) {
       this.gameConfig.playerTeams = gameConfig.playerTeams;
     }
+
+    if (gameConfig.maxPlayers !== undefined) {
+      this.gameConfig.maxPlayers = gameConfig.maxPlayers;
+    }
   }
 
   public joinClient(client: Client) {

@@ -823,6 +823,7 @@ export class HostLobbyModal extends LitElement {
         detail: {
           config: {
             gameMap: this.selectedMap,
+            maxPlayers: 8,
             gameMapSize: this.compactMap
               ? GameMapSize.Compact
               : GameMapSize.Normal,

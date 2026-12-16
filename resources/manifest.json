@@ -1,25 +1,28 @@
 {
   "icons": [
     {
-      "purpose": "maskable",
-      "sizes": "512x512",
-      "src": "/icons/icon512_maskable.png",
-      "type": "image/png"
+      "purpose": "any",
+      "sizes": "any",
+      "src": "/images/Favicon.svg",
+      "type": "image/svg+xml"
     },
     {
-      "purpose": "any",
-      "sizes": "512x512",
-      "src": "/icons/icon512_rounded.png",
-      "type": "image/png"
+      "purpose": "maskable",
+      "sizes": "any",
+      "src": "/images/Favicon.svg",
+      "type": "image/svg+xml"
     }
   ],
   "orientation": "portrait",
-  "display_override": ["fullscreen", "minimal-ui"],
+  "display_override": [
+    "fullscreen",
+    "minimal-ui"
+  ],
   "display": "standalone",
   "dir": "auto",
   "lang": "en",
-  "name": "OpenFront.io",
-  "short_name": "OpenFront",
+  "name": "APEX FRONT",
+  "short_name": "APEX FRONT",
   "start_url": "/",
   "id": "/"
 }

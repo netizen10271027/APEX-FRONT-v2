@@ -5,7 +5,11 @@ describe("HostLobbyModal player limit", () => {
     const modal = Object.create(HostLobbyModal.prototype) as any;
     const dispatchEvent = vi.fn();
     modal.dispatchEvent = dispatchEvent;
-    modal.disabledUnits = [];
+    Object.defineProperty(modal, "disabledUnits", {
+      value: [],
+      writable: true,
+      configurable: true,
+    });
 
     await modal.putGameConfig();
 

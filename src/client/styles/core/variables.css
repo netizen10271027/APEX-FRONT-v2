@@ -6,19 +6,19 @@
   --boxBackgroundColor: #111827cc;
   --fontColor: #202020;
   --fontColorLight: #fff;
-  --primaryColor: #2563eb;
-  --primaryColorHover: #1d4ed8;
+  --primaryColor: #dc2626;
+  --primaryColorHover: #b91c1c;
   --primaryColorDisabled: linear-gradient(
     to right,
     rgb(74, 74, 74),
     rgb(61, 61, 61)
   );
-  --secondaryColor: #dbeafe;
-  --secondaryColorHover: #bfdbfe;
+  --secondaryColor: #fee2e2;
+  --secondaryColorHover: #fecaca;
   --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
-  --primaryColorDark: #3b82f6;
-  --primaryColorHoverDark: #2563eb;
+  --primaryColorDark: #ef4444;
+  --primaryColorHoverDark: #dc2626;
   --primaryColorDisabledDark: #4b5563;
   --secondaryColorDark: #374151;
   --secondaryColorHoverDark: #4b5563;

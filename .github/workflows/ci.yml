@@ -70,9 +70,4 @@ jobs:
           node-version: "20"
           cache: "npm"
       - run: npm ci
-      - name: Show formatting diffs
-        run: |
-          npx prettier index.html | diff -u index.html - || true
-          npx prettier resources/manifest.json | diff -u resources/manifest.json - || true
-          npx prettier src/client/graphics/layers/StructureIconsLayer.ts | diff -u src/client/graphics/layers/StructureIconsLayer.ts - || true
       - run: npx prettier --check .

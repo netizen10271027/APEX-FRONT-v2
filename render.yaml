@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: apex-front-free
+    runtime: docker
+    plan: free
+    region: frankfurt
+    branch: render-free-deploy
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/env
+    autoDeploy: true
+    envVars:
+      - key: GAME_ENV
+        value: dev
+      - key: RENDER_DEPLOY
+        value: "true"
+      - key: PORT
+        value: "10000"
+      - key: NODE_ENV
+        value: production

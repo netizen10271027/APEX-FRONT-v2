@@ -12,9 +12,7 @@ import {
 } from "../../../core/game/Game";
 import { GameUpdateType } from "../../../core/game/GameUpdates";
 import { GameView, UnitView } from "../../../core/game/GameView";
-import {
-  ToggleStructureEvent as ToggleStructuresEvent,
-} from "../../InputHandler";
+import { ToggleStructureEvent as ToggleStructuresEvent } from "../../InputHandler";
 import { TransformHandler } from "../TransformHandler";
 import { UIState } from "../UIState";
 import { Layer } from "./Layer";

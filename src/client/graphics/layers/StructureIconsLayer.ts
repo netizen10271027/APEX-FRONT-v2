@@ -15,8 +15,8 @@ import { GameView, UnitView } from "../../../core/game/GameView";
 import { ToggleStructureEvent as ToggleStructuresEvent } from "../../InputHandler";
 import { TransformHandler } from "../TransformHandler";
 import { UIState } from "../UIState";
-import { Layer } from "./Layer";
 import { GhostStructureManager } from "./GhostStructureManager";
+import { Layer } from "./Layer";
 import {
   DOTS_ZOOM_THRESHOLD,
   ICON_SCALE_FACTOR_ZOOMED_IN,

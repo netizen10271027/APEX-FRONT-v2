@@ -61,8 +61,12 @@ export class PrivilegeRefresher {
       );
       this.log.info(`Privilege checker loaded successfully`);
     } catch (error) {
-      this.log.error(`Failed to fetch cosmetics from ${this.endpoint}:`, error);
-      throw error;
+      // Keep using the fail-open checker (or the last successfully loaded
+      // checker) when the optional cosmetics endpoint is unavailable.
+      this.log.warn(
+        `Cosmetics are unavailable at ${this.endpoint}; continuing with the fallback privilege checker.`,
+        error,
+      );
     }
   }
 }

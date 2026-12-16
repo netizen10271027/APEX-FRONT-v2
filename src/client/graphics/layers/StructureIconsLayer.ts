@@ -10,7 +10,9 @@ import {
   PlayerID,
   UnitType,
 } from "../../../core/game/Game";
-import { GameUpdateType } from "../../../core/game/GameUpdates";
+import {
+  GameUpdateType,
+} from "../../../core/game/GameUpdates";
 import { GameView, UnitView } from "../../../core/game/GameView";
 import {
   ToggleStructureEvent as ToggleStructuresEvent,

@@ -2,13 +2,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="resources/images/OpenFrontLogoDark.svg">
     <source media="(prefers-color-scheme: light)" srcset="resources/images/OpenFrontLogo.svg">
-    <img src="resources/images/OpenFrontLogo.svg" alt="OpenFrontIO Logo" width="300">
+    <img src="resources/images/OpenFrontLogo.svg" alt="APEX FRONT - based on OpenFront" width="300">
   </picture>
 </p>
 
-[OpenFront.io](https://openfront.io/) is an online real-time strategy game focused on territorial control and alliance building. Players compete to expand their territory, build structures, and form strategic alliances in various maps based on real-world geography.
+# APEX FRONT\n\nAPEX FRONT is a community fork of OpenFront, retaining its real-time strategy gameplay, territorial control, alliances, maps, and multiplayer systems while introducing a custom red-and-black visual identity.
 
-This is a fork/rewrite of WarFront.io. Credit to https://github.com/WarFrontIO.
+This project is based on OpenFrontIO and its upstream history. Original project: https://github.com/openfrontio/OpenFrontIO. Earlier project credit: https://github.com/WarFrontIO.
 
 ![CI](https://github.com/openfrontio/OpenFrontIO/actions/workflows/ci.yml/badge.svg)
 [![Crowdin](https://badges.crowdin.net/openfront-mls/localized.svg)](https://crowdin.com/project/openfront-mls)
